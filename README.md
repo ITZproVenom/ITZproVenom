@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tenor.com/view/levi-attack-on-titan-aot-odm-gif-20741375"><img src="https://media1.tenor.com/m/2vrySnGMeGUAAAAd/levi-attack-on-titan.gif" width="680" alt="Levi in motion in Attack on Titan"></a>
+  <img src="assets/profile-clip-2.gif" width="680" alt="Red playing cards swirling around a clock face">
 </p>
 
 ## A little about me
@@ -34,5 +34,5 @@ Model conversations, an in-app browser, and a local Alpine terminal in one app. 
 - **[WallpaperEngineExporter](https://github.com/ITZproVenom/WallpaperEngineExporter)** takes video wallpapers and exports them on iPhone.
 
 <p align="center">
-  <a href="https://tenor.com/view/frieren-fern-zoltraak-fighting-spell-gif-18242932166030064155"><img src="https://media1.tenor.com/m/_SvqJlnE-hsAAAAd/frieren-fern.gif" width="680" alt="Fern casting combat magic in Frieren"></a>
+  <img src="assets/profile-clip-1.gif" width="680" alt="Red and black anime scene">
 </p>
