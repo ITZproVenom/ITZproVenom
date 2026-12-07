@@ -1,22 +1,28 @@
 <p align="center">
-  <img src="assets/after-hours-arcade.svg" alt="ITZproVenom — After Hours Arcade. A neon skyline and an anime arcade pilot." width="920">
+  <a href="https://giphy.com/gifs/Edgerunners-anime-cyberpunk-edgerunners-fAaalM0ktvxfPkBd3u">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://media4.giphy.com/media/fAaalM0ktvxfPkBd3u/giphy_s.gif">
+      <img src="https://media4.giphy.com/media/fAaalM0ktvxfPkBd3u/giphy.gif" width="620" alt="Lucy looking out a window in Cyberpunk: Edgerunners">
+    </picture>
+  </a>
 </p>
 
-## 🕹️ About me
+# hey, i'm ITZproVenom
 
-I build things I’d actually use: game-streaming tools, mobile apps, and whatever else makes a good side quest. Off the keyboard, I’m into games, anime, and worlds with too much neon.
+I’m into anime and games. Most of my repos start with “can I get this running on my iPhone?”
 
-## 👾 Quest select
+### what i'm building
 
-| Slot | Project | The hook |
-| :--- | :--- | :--- |
-| **01 · STREAM** | [**Arcveil**](https://github.com/ITZproVenom/Arcveil) | An Xbox Cloud Gaming client with a controller-first player. |
-| **02 · BUILD** | [**Synapse**](https://github.com/ITZproVenom/Synapse) | An iPhone workspace for AI conversations and local tools, built on OpenMinis. |
+- **[Arcveil](https://github.com/ITZproVenom/Arcveil)** · Xbox cloud gaming on iPhone, with a player built around controllers and touch.
+- **[Synapse](https://github.com/ITZproVenom/Synapse)** · An iPhone workspace for AI models, with a real Alpine terminal. I’m rebuilding the interface.
 
-## 🌙 After hours
-
-**Game mode:** story-driven worlds &nbsp;·&nbsp; **Anime mode:** sci-fi and cyberpunk &nbsp;·&nbsp; **Build mode:** make it feel good to use
-
-```text
-> no high-score board. the projects are the save files.
-```
+<p align="center">
+  <a href="https://giphy.com/gifs/Edgerunners-cyberpunk-edgerunners-car-jumps-off-to-the-opposite-road-pulling-pIZKiGGciHSNk31oPQ">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://media1.giphy.com/media/pIZKiGGciHSNk31oPQ/giphy_s.gif">
+      <img src="https://media1.giphy.com/media/pIZKiGGciHSNk31oPQ/giphy.gif" width="300" alt="A car races down a highway in Cyberpunk: Edgerunners">
+    </picture>
+  </a>
+  <br>
+  <sub>GIFs from the <a href="https://giphy.com/edgerunners">official Cyberpunk: Edgerunners GIPHY</a>.</sub>
+</p>
