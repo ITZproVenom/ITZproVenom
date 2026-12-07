@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="76" viewBox="0 0 680 76" role="img" aria-labelledby="t">
+<title id="t">Handheld controls with a moving signal and illuminated buttons</title>
+<defs>
+ <linearGradient id="shell" x2="0" y2="1"><stop stop-color="#1b1a2d"/><stop offset="1" stop-color="#10101c"/></linearGradient>
+ <linearGradient id="ink"><stop stop-color="#aa78ef"/><stop offset="1" stop-color="#8bfae4"/></linearGradient>
+ <clipPath id="track"><rect x="96" y="18" width="462" height="40" rx="9"/></clipPath>
+</defs>
+<style>
+ .signal{stroke-dasharray:24 470;animation:trace 7s linear infinite}
+ .ticks{animation:blink 3.2s ease-in-out infinite}
+ .key{animation:blink 3.8s ease-in-out infinite}
+ .key:nth-of-type(2){animation-delay:-1s}
+ .key:nth-of-type(3){animation-delay:-2s}
+ .key:nth-of-type(4){animation-delay:-3s}
+ @keyframes trace{from{stroke-dashoffset:25}to{stroke-dashoffset:-469}}
+ @keyframes blink{0%,100%{opacity:.48}50%{opacity:1}}
+ @media(prefers-reduced-motion:reduce){.signal,.ticks,.key{animation:none}}
+</style>
+<rect x="1" y="1" width="678" height="74" rx="21" fill="url(#shell)" stroke="#554369"/>
+<path d="M18 23V18a5 5 0 0 1 5-5h20m594 0h20a5 5 0 0 1 5 5v5M18 53v5a5 5 0 0 0 5 5h20m594 0h20a5 5 0 0 0 5-5v-5" fill="none" stroke="#60516e" stroke-width="1"/>
+<path d="M46 22h13v10h10v13H59v10H46V45H36V32h10z" fill="#211b32" stroke="#ae92c5" stroke-width="1.4" stroke-linejoin="round"/>
+<circle class="ticks" cx="52.5" cy="38.5" r="3.7" fill="#d8b7ff"/>
+<rect x="96" y="18" width="462" height="40" rx="9" fill="#0d0e18" stroke="#3d344f"/>
+<g clip-path="url(#track)">
+ <path d="M100 28h456M100 38h456M100 48h456" stroke="#282236" stroke-width=".7" stroke-dasharray="2 6"/>
+ <path d="M105 38h95l8-9 12 18 8-9h76l9-5 12 10 8-5h75l10-13 12 23 9-10h115" fill="none" stroke="#4a4164" stroke-width="1.4"/>
+ <path class="signal" d="M105 38h95l8-9 12 18 8-9h76l9-5 12 10 8-5h75l10-13 12 23 9-10h115" fill="none" stroke="url(#ink)" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<g stroke-width="1.2">
+ <circle class="key" cx="618" cy="24" r="5.8" fill="#dcb9ff" stroke="#b07be7"/>
+ <circle class="key" cx="632" cy="38" r="5.8" fill="#86ecd9" stroke="#5cb5ac"/>
+ <circle class="key" cx="618" cy="52" r="5.8" fill="#f5a7cc" stroke="#b16c9a"/>
+ <circle class="key" cx="604" cy="38" r="5.8" fill="#9ba8f9" stroke="#747fc7"/>
+</g>
+</svg>
