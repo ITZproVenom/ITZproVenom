@@ -13,7 +13,6 @@ I build things I wish already existed on iPhone. Sometimes that’s a better way
 
 - **Building:** SwiftUI interfaces, game-streaming controls, and tools that work locally when they can.
 - **Playing:** Cyberpunk and Resident Evil are both my kind of thing, for very different reasons.
-- **Anime:** Attack on Titan and Frieren.
 
 <p align="center">
   <img src="assets/handheld-signal.svg" width="680" alt="Controller lights pulsing around a moving signal">
