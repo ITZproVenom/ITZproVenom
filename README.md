@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://tenor.com/view/attack-on-titan-mikasa-gif-20560083"><img src="https://media1.tenor.com/m/sdAzlXTJX2YAAAAd/attack-on-titan-mikasa.gif" width="46%" alt="Mikasa with her red scarf in Attack on Titan"></a>
-  <a href="https://tenor.com/view/anime-frieren-flovers-flover-elf-gif-17491954751701264744"><img src="https://media1.tenor.com/m/8r_oK5pcKWgAAAAd/anime-frieren.gif" width="46%" alt="Frieren in a field of flowers"></a>
+  <a href="https://tenor.com/view/levi-attack-on-titan-aot-odm-gif-20741375"><img src="https://media1.tenor.com/m/2vrySnGMeGUAAAAd/levi-attack-on-titan.gif" width="46%" alt="Levi in motion in Attack on Titan"></a>
+  <a href="https://tenor.com/view/frieren-fern-zoltraak-fighting-spell-gif-18242932166030064155"><img src="https://media1.tenor.com/m/_SvqJlnE-hsAAAAd/frieren-fern.gif" width="46%" alt="Fern casting combat magic in Frieren"></a>
 </p>
 
 ## Hey, I’m Bestin
