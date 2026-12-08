@@ -1,4 +1,4 @@
-<h1 align="center">Bestin</h1>
+<h1 align="center">Hi,I'm Bestin</h1>
 <p align="center">
   <kbd>iPhone apps</kbd> &nbsp; <kbd>Games</kbd> &nbsp; <kbd>Anime</kbd>
 </p>
